@@ -1,0 +1,18 @@
+# Node
+node_modules/
+build/
+
+# React
+.env
+
+# .NET
+bin/
+obj/
+
+# VS
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
